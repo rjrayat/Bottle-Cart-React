@@ -1,0 +1,18 @@
+.bottle-box-img {
+    width: 200px;
+}
+
+
+.bottle-box {
+    border: 2px solid fuchsia;
+    margin: 10px;
+    width: 300px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.bottle-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
